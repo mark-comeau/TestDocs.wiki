@@ -10,18 +10,18 @@
 ## 1. Overview
 
 ## 2. Architecture Features
-  - ArangoDB
-	- Azure Function
-	- SignalR
-	- Electron
-	- Angular
+  - [[ArangoDB]]
+  - Azure Function
+  - [[SignalR]]
+  - Electron
+  - Angular
 
 ## 3. Modules
   - Accounting
-	- Common
-	- Order Entry
-	- Order Processing
-	- Product
+  - [[Common]]
+  - [[Order Entry]]
+  - Order Processing
+  - Product
 
 ## 4. Notes/Additional Information
 
