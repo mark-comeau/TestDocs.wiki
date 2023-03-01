@@ -17,7 +17,7 @@
   - Angular
 
 ## 3. Modules
-  - Accounting
+  - [[Accounting]]
   - [[Common]]
   - [[Order Entry]]
   - Order Processing
