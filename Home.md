@@ -13,7 +13,7 @@
   - [[ArangoDB]]
   - Azure Function
   - [[SignalR]]
-  - Electron
+  - [[Electron]]
   - Angular
 
 ## 3. Modules
