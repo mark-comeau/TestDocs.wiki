@@ -1,3 +1,28 @@
-Welcome to the TestDocs wiki!
+# Comsense ERP Specification
 
-[Issue 5](../../issues/5)
+**Table Of Contents**
+- [1. Overview](#1-overview)
+- [2. Architecture Features](#2-architecture-features)
+- [3. Modules](#3-modules)
+- [4. Notes/Additional Information](#4-notesadditional-information)
+- [5. References](#5-references)
+
+## 1. Overview
+
+## 2. Architecture Features
+  - ArangoDB
+	- Azure Function
+	- SignalR
+	- Electron
+	- Angular
+
+## 3. Modules
+  - Accounting
+	- Common
+	- Order Entry
+	- Order Processing
+	- Product
+
+## 4. Notes/Additional Information
+
+## 5. References
