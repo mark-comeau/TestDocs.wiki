@@ -11,17 +11,21 @@
 
 ## 2. Architecture Features
   - [[ArangoDB]]
-  - Azure Function
-  - [[SignalR]]
+  - [[Angular]]
   - [[Electron]]
-  - Angular
+  - [[Azure AD B2C Tenant]]
+  - [[Azure Function App]]
+  - [[SignalR]]
+  - [[Static Web App]]
+  - [[Azure Storage]]
+  - [[Azure Key Vault]]
 
 ## 3. Modules
   - [[Accounting]]
   - [[Common]]
   - [[Order Entry]]
-  - Order Processing
-  - Product
+  - [[Order Processing]]
+  - [[Product]]
 
 ## 4. Notes/Additional Information
 
