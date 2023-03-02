@@ -30,4 +30,6 @@
 ## 4. Notes/Additional Information
 Issues: [#5](/mark-comeau/TestDocs/issues/5), [#6](/mark-comeau/TestDocs/issues/6)
 
+Issues: [#5](../issues/5), [#6](../issues/6)
+
 ## 5. References
