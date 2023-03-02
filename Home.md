@@ -32,4 +32,12 @@ Issues: [#5](/mark-comeau/TestDocs/issues/5), [#6](/mark-comeau/TestDocs/issues/
 
 Issues: [#5](../issues/5), [#6](../issues/6)
 
+- As a User, I want to be able to save a Sales Order.
+  - [x] [#5](/mark-comeau/TestDocs/issues/5)
+  - [ ] [#6](/mark-comeau/TestDocs/issues/6)
+
+- As a User, I want to be able to save a Sales Order.
+  - [ ] [#5](../issues/5)
+  - [x] [#6](../issues/6)
+
 ## 5. References
