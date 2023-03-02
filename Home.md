@@ -28,5 +28,6 @@
   - [[Product]]
 
 ## 4. Notes/Additional Information
+[Issue #5](../../issues/5)
 
 ## 5. References
