@@ -1,9 +1,8 @@
 # ArangoDB Specification
-[Home1](..)
-[Home2](/)
-[Home3](../)
-[Home4](../..)
-[Home5](../../)
+[Home1](.)
+[Home2](../)
+[Home3](../..)
+[[Home]]
 
 **Table Of Contents**
 - [1. Overview](#1-overview)
