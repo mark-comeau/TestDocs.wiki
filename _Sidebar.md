@@ -9,6 +9,7 @@
   - [[Angular|Angular Architecture Feature]]
   - [[ArangoDB|ArangoDB Architecture Feature]]
   - [[Electron|Electron Architecture Feature]]
+  - Microsoft Azure
 - [[Architecture Features Bad|Home#2-architecture-features]]
   - [[Angular|Angular Architecture Feature]]
   - [[ArangoDB|ArangoDB Architecture Feature]]
