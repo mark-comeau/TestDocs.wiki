@@ -1,6 +1,6 @@
 - [[Home|Home]]
 
-- [[Architecture Features|Home#2-architecture-features]]
+- [[Architecture Features5|Home#2-architecture-features]]
   - [[Angular|Angular Architecture Feature]]
   - [[ArangoDB|ArangoDB Architecture Feature]]
   - [[Electron|Electron Architecture Feature]]
