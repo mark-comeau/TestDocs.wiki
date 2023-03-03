@@ -4,6 +4,9 @@
 - [Link 3](wiki/Home#2-architecture-features)
 - [Link 4](wiki/Angular Architecture Feature)
 - [Link 5](wiki/Angular-Architecture-Feature)
+- [[Architecture Features1|Home#2-architecture-features]]
+- [[Architecture Features2|Home#2-architecture-features]]
+  - [[Angular|Angular Architecture Feature]]
 - [[Architecture Features|Home#2-architecture-features]]
   - [[Angular|Angular Architecture Feature]]
   - [[ArangoDB|ArangoDB Architecture Feature]]
