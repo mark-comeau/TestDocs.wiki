@@ -1,16 +1,15 @@
 - [[Home|Home]]
-- [[Link 1|Home#2-architecture-features]]
-- [Link 2](wiki/Home)
-- [Link 3](wiki/Home#2-architecture-features)
-- [Link 4](wiki/Angular Architecture Feature)
-- [Link 5](wiki/Angular-Architecture-Feature)
-- [[Architecture Features1|Home#2-architecture-features]]
-- [[Architecture Features2|Home#2-architecture-features]]
+- [[Architecture Features|Home#2-architecture-features]]
   - [[Angular|Angular Architecture Feature]]
   - [[ArangoDB|ArangoDB Architecture Feature]]
   - [[Electron|Electron Architecture Feature]]
   - Microsoft Azure
     - [[Azure AD B2C Tenant|Azure AD B2C Tenant Architecture Feature]]
+    - [[Azure Function App|Azure Function App Architecture Feature]]
+    - [[Azure Key Vault|Azure Key Vault Architecture Feature]]
+    - [[Azure Static Web App|Azure Static Web App Architecture Feature]]
+    - [[Azure Storage|Azure Storage Architecture Feature]]
+    - [[SignalR|SignalR Architecture Feature]]
 - [[Architecture Features Bad|Home#2-architecture-features]]
   - [[Angular|Angular Architecture Feature]]
   - [[ArangoDB|ArangoDB Architecture Feature]]
