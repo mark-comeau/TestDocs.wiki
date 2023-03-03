@@ -1,5 +1,5 @@
 # Use Tax Feature
-[[Home]] > [[Common|CommonModule]] > [[Tax|TaxFeature]]
+[[Home]] > [[Common|CommonModule]] > [[Tax|Tax Feature]]
 
 **Contents**
 - [1. Overview](#1-overview)

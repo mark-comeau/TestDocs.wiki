@@ -1,5 +1,5 @@
-# Tax Feature
-[[Home]] > [[Common|CommonModule]]
+# Sales Tax Feature
+[[Home]] > [[Common|CommonModule]] > [[Tax|Tax-Feature]]
 
 **Contents**
 - [1. Overview](#1-overview)
@@ -23,5 +23,3 @@
 ## 4. Notes/Additional Information
 
 ## 5. References
-- [[Sales Tax|SalesTaxFeature]]
-- [[Use Tax|UseTaxFeature]]
