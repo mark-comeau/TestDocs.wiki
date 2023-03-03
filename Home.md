@@ -18,7 +18,7 @@
     - [[Function App|FunctionAppArchitectureFeature]]
     - [[Key Vault|AzureKeyVaultArchitectureFeature]]
     - [[SignalR|SignalRArchitectureFeature]]
-    - [[Static Web App]StaticWebAppArchitectureFeature]]
+    - [[Static Web App|StaticWebAppArchitectureFeature]]
     - [[Storage|AzureStorageArchitectureFeature]]
 
 ## 3. Modules
