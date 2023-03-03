@@ -1,6 +1,6 @@
-# Comsense ERP Specification
+# Comsense ERP
 
-**Table Of Contents**
+**Contents**
 - [1. Overview](#1-overview)
 - [2. Architecture Features](#2-architecture-features)
 - [3. Modules](#3-modules)
@@ -10,36 +10,25 @@
 ## 1. Overview
 
 ## 2. Architecture Features
-  - [[ArangoDB]]
-  - [[Angular]]
-  - [[Electron]]
-  - [[Azure AD B2C Tenant]]
-  - [[Azure Function App]]
-  - [[SignalR]]
-  - [[Static Web App]]
-  - [[Azure Storage]]
-  - [[Azure Key Vault]]
+  - [[Angular|AngularArchitectureFeature]]
+  - [[ArangoDB|ArangoDBArchitectureFeature]]
+  - [[Electron|ElectronArchitectureFeature]]
+  - Microsoft Azure
+    - [[AD B2C Tenant|ADB2CTenantArchitectureFeature]]
+    - [[Function App|FunctionAppArchitectureFeature]]
+    - [[Key Vault|AzureKeyVaultArchitectureFeature]]
+    - [[SignalR|SignalRArchitectureFeature]]
+    - [[Static Web App]StaticWebAppArchitectureFeature]]
+    - [[Storage|AzureStorageArchitectureFeature]]
 
 ## 3. Modules
-  - [[Accounting]]
-  - [[Common]]
-  - [[Order Entry]]
-  - [[Order Processing]]
-  - [[Product]]
+  - [[Accounting|AccountingModule]]
+  - [[Common|CommonModule]]
+  - [[Order Entry|OrderEntryModule]]
+  - [[Order Processing|OrderProcessingModule]]
+  - [[Product|ProductModule]]
 
 ## 4. Notes/Additional Information
-Links Type 1:
-Issues: [#5](/mark-comeau/TestDocs/issues/5), [#6](/mark-comeau/TestDocs/issues/6)
-
-Links Type 2:
-Issues: [#5](../issues/5), [#6](../issues/6)
-
-- As a User, I want to be able to save a Sales Order.
-  - [x] [#5](/mark-comeau/TestDocs/issues/5)
-  - [ ] [#6](/mark-comeau/TestDocs/issues/6)
-
-- As a User, I want to be able to save a Sales Order.
-  - [ ] [#5](../issues/5)
-  - [x] [#6](../issues/6)
 
 ## 5. References
+- [[Markdown Hints|MarkdownHints]]
