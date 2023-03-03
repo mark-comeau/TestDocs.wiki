@@ -35,7 +35,7 @@
 - [[Product|Product Module]]
   - [[Item|Item Feature]]
 
-### [References](Home#5-references)
+### [References](#5-references)
 - [[Product Development Process|_Product Development Process]]
 - Templates
   - [[Product Template|_Product Template]]
