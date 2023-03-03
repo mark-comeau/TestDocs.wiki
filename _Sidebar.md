@@ -1,4 +1,4 @@
-### [[Home|Home]]
+### [[Home]]
 
 ### [Architecture Features](../wiki/#2-architecture-features)
 - [[Angular|Angular Architecture Feature]]
@@ -12,7 +12,7 @@
   - [[Storage|Azure Storage Architecture Feature]]
   - [[SignalR|SignalR Architecture Feature]]
 
-### [Modules](/wiki/#3-modules)
+### [Modules](../wiki/#3-modules)
 - [[Accounting|Accounting Module]]
   - [[Account|Account Feature]]
   - [[Journal Entry|Journal Entry Feature]]
@@ -35,7 +35,7 @@
 - [[Product|Product Module]]
   - [[Item|Item Feature]]
 
-### [References](wiki/#5-references)
+### [References](../wiki/#5-references)
 - [[Product Development Process|_Product Development Process]]
 - Templates
   - [[Product Template|_Product Template]]
