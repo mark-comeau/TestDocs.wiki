@@ -1,5 +1,5 @@
-# Division Feature
-[[Home]] > [[Common|CommonModule]]
+# Vendor Feature
+[[Home]] > [[Common|Common Module]]
 
 **Contents**
 - [1. Overview](#1-overview)

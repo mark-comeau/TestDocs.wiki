@@ -1,5 +1,5 @@
-# Warehouse Feature
-[[Home]] > [[Common|CommonModule]]
+# Company Feature
+[[Home]] > [[Common|Common Module]]
 
 **Contents**
 - [1. Overview](#1-overview)

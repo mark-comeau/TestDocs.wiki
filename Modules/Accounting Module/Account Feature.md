@@ -1,5 +1,5 @@
-# Sales Order Feature
-[[Home]] > [[Order Entry|OrderEntryModule]]
+# Account Feature
+[[Home]] > [[Accounting|Accounting Module]]
 
 **Contents**
 - [1. Overview](#1-overview)
@@ -23,4 +23,3 @@
 ## 4. Notes/Additional Information
 
 ## 5. References
-- [[Sales Order Line Item|SalesOrderLineItemFeature]]

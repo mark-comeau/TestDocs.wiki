@@ -1,5 +1,5 @@
-# User Feature
-[[Home]] > [[Common|CommonModule]]
+# Sales Order Line Item Feature
+[[Home]] > [[Order Entry|Order Entry Module]] > [[Sales Order|Sales Order Feature]]
 
 **Contents**
 - [1. Overview](#1-overview)

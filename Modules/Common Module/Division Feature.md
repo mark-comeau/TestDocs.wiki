@@ -1,5 +1,5 @@
-# Account Feature
-[[Home]] > [[Accounting|AccountingModule]]
+# Division Feature
+[[Home]] > [[Common|Common Module]]
 
 **Contents**
 - [1. Overview](#1-overview)

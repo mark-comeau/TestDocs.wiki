@@ -1,5 +1,5 @@
-# Vendor Feature
-[[Home]] > [[Common|CommonModule]]
+# Sales Order Feature
+[[Home]] > [[Order Entry|Order Entry Module]]
 
 **Contents**
 - [1. Overview](#1-overview)
@@ -23,3 +23,4 @@
 ## 4. Notes/Additional Information
 
 ## 5. References
+- [[Sales Order Line Item|Sales Order Line Item Feature]]

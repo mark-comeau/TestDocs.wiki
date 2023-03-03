@@ -1,5 +1,5 @@
-# Item Feature
-[[Home]] > [[Product|ProductModule]]
+# Journal Entry Feature
+[[Home]] > [[Accounting|Accounting Module]]
 
 **Contents**
 - [1. Overview](#1-overview)

@@ -1,4 +1,4 @@
-# Order Entry Module
+# Accounting Module
 [[Home]]
 
 **Contents**
@@ -10,9 +10,8 @@
 ## 1. Overview
 
 ## 2. Features
-  - [[Order|OrderFeature]]
-  - [[Sales Order|SalesOrderFeature]]
-    - [[Sales Order Line Item|SalesOrderLineItemFeature]]
+  - [[Account|Account Feature]]
+  - [[Journal Entry|Journal Entry Feature]]
 
 ## 3. Notes/Additional Information
 

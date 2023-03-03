@@ -1,4 +1,4 @@
-# Order Processing Module
+# Order Entry Module
 [[Home]]
 
 **Contents**
@@ -10,7 +10,9 @@
 ## 1. Overview
 
 ## 2. Features
-  - [[Customer Invoice|CustomerInvoiceFeature]]
+  - [[Order|Order Feature]]
+  - [[Sales Order|Sales Order Feature]]
+    - [[Sales Order Line Item|Sales Order Line Item Feature]]
 
 ## 3. Notes/Additional Information
 

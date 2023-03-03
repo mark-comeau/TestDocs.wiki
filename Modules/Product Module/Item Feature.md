@@ -1,5 +1,5 @@
-# Use Tax Feature
-[[Home]] > [[Common|CommonModule]] > [[Tax|Tax Feature]]
+# Item Feature
+[[Home]] > [[Product|Product Module]]
 
 **Contents**
 - [1. Overview](#1-overview)

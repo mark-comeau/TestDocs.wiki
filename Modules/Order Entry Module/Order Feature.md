@@ -1,5 +1,5 @@
-# Tax Feature
-[[Home]] > [[Common|CommonModule]]
+# Order Feature
+[[Home]] > [[Order Entry|Order Entry Module]]
 
 **Contents**
 - [1. Overview](#1-overview)
@@ -23,5 +23,3 @@
 ## 4. Notes/Additional Information
 
 ## 5. References
-- [[Sales Tax|Sales-Tax-Feature]]
-- [[Use Tax|Use Tax Feature]]

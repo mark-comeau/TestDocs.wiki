@@ -1,5 +1,5 @@
-# Sales Tax Feature
-[[Home]] > [[Common|CommonModule]] > [[Tax|Tax-Feature]]
+# Warehouse Feature
+[[Home]] > [[Common|Common Module]]
 
 **Contents**
 - [1. Overview](#1-overview)

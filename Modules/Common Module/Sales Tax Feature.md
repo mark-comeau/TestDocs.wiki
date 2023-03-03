@@ -1,5 +1,5 @@
-# Sales Order Line Item Feature
-[[Home]] > [[Order Entry|OrderEntryModule]] > [[Sales Order|SalesOrderFeature]]
+# Sales Tax Feature
+[[Home]] > [[Common|Common Module]] > [[Tax|Tax Feature]]
 
 **Contents**
 - [1. Overview](#1-overview)

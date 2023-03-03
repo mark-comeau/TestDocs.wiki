@@ -1,4 +1,4 @@
-# Accounting Module
+# Order Processing Module
 [[Home]]
 
 **Contents**
@@ -10,8 +10,7 @@
 ## 1. Overview
 
 ## 2. Features
-  - [[Account|AccountFeature]]
-  - [[Journal Entry|JournalEntryFeature]]
+  - [[Customer Invoice|Customer Invoice Feature]]
 
 ## 3. Notes/Additional Information
 

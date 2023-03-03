@@ -1,5 +1,5 @@
-# Customer Feature
-[[Home]] > [[Common|CommonModule]]
+# Use Tax Feature
+[[Home]] > [[Common|Common Module]] > [[Tax|Tax Feature]]
 
 **Contents**
 - [1. Overview](#1-overview)

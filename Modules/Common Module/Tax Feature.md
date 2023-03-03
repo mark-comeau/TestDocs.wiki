@@ -1,5 +1,5 @@
-# Journal Entry Feature
-[[Home]] > [[Accounting|AccountingModule]]
+# Tax Feature
+[[Home]] > [[Common|Common Module]]
 
 **Contents**
 - [1. Overview](#1-overview)
@@ -23,3 +23,5 @@
 ## 4. Notes/Additional Information
 
 ## 5. References
+- [[Sales Tax|Sales Tax Feature]]
+- [[Use Tax|Use Tax Feature]]
