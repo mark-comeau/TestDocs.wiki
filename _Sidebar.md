@@ -1,4 +1,5 @@
 - [[Home|Home]]
+
 - [[Architecture Features|Home#2-architecture-features]]
   - [[Angular|Angular Architecture Feature]]
   - [[ArangoDB|ArangoDB Architecture Feature]]
@@ -10,6 +11,7 @@
     - [[Azure Static Web App|Azure Static Web App Architecture Feature]]
     - [[Azure Storage|Azure Storage Architecture Feature]]
     - [[SignalR|SignalR Architecture Feature]]
+
 - [[Architecture Features Bad|Home#2-architecture-features]]
   - [[Angular|Angular Architecture Feature]]
   - [[ArangoDB|ArangoDB Architecture Feature]]
