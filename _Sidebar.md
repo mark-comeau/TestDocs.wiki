@@ -1,6 +1,6 @@
 ### [[Home|Home]]
 
-### [Architecture Features](Home#2-architecture-features)
+### [Architecture Features](#2-architecture-features)
 - [[Angular|Angular Architecture Feature]]
 - [[ArangoDB|ArangoDB Architecture Feature]]
 - [[Electron|Electron Architecture Feature]]
@@ -12,7 +12,7 @@
   - [[Azure Storage|Azure Storage Architecture Feature]]
   - [[SignalR|SignalR Architecture Feature]]
 
-### [[Modules|#3-modules]]
+### [Modules](#3-modules)
 - [[Accounting|Accounting Module]]
   - [[Account|Account Feature]]
   - [[Journal Entry|Journal Entry Feature]]
