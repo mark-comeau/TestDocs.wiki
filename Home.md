@@ -37,4 +37,4 @@
   - [[Architecture Feature Template|_Architecture Feature Template]]
   - [[Module Template|_Module Template]]
   - [[Feature Template|_Feature Template]]
-- [[Markdown Hints|Markdown Hints]]
+- [[Markdown Hints|_Markdown Hints]]
