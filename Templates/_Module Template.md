@@ -1,4 +1,4 @@
-# {ModuleName} Module
+```# {ModuleName} Module
 [[Home]]
 
 **Contents**
@@ -15,3 +15,5 @@
 ## 3. Notes/Additional Information
 
 ## 4. References
+
+```

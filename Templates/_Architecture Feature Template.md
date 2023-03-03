@@ -1,4 +1,4 @@
-# {ArchitectureFeatureName} Architecture Feature
+```# {ArchitectureFeatureName} Architecture Feature
 [[Home]]
 
 **Contents**
@@ -14,3 +14,5 @@
 ## 3. Notes/Additional Information
 
 ## 4. References
+
+```

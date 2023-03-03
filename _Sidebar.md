@@ -41,8 +41,4 @@
   - [[Architecture Feature Template|_Architecture Feature Template]]
   - [[Module Template|_Module Template]]
   - [[Feature Template|_Feature Template]]
-  - [[Product Template 1|Product Template]]
-  - [[Architecture Feature Template 1|Architecture Feature Template]]
-  - [[Module Template 1|Module Template]]
-  - [[Feature Template 1|Feature Template]]
 - [[Markdown Hints|Markdown Hints]]
