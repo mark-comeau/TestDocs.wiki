@@ -14,11 +14,11 @@
 - [[ArangoDB|ArangoDB Architecture Feature]]
 - [[Electron|Electron Architecture Feature]]
 - Microsoft Azure
-  - [[Azure AD B2C Tenant|Azure AD B2C Tenant Architecture Feature]]
-  - [[Azure Function App|Azure Function App Architecture Feature]]
-  - [[Azure Key Vault|Azure Key Vault Architecture Feature]]
-  - [[Azure Static Web App|Azure Static Web App Architecture Feature]]
-  - [[Azure Storage|Azure Storage Architecture Feature]]
+  - [[AD B2C Tenant|Azure AD B2C Tenant Architecture Feature]]
+  - [[Function App|Azure Function App Architecture Feature]]
+  - [[Key Vault|Azure Key Vault Architecture Feature]]
+  - [[Static Web App|Azure Static Web App Architecture Feature]]
+  - [[Storage|Azure Storage Architecture Feature]]
   - [[SignalR|SignalR Architecture Feature]]
 
 ## 3. Modules
