@@ -10,7 +10,7 @@
 ## 1. Overview
 
 ## 2. Features
-  - [[Item|Item Feature]]
+- [[Item|Item Feature]]
 
 ## 3. Notes/Additional Information
 

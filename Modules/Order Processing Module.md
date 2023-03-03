@@ -10,7 +10,7 @@
 ## 1. Overview
 
 ## 2. Features
-  - [[Customer Invoice|Customer Invoice Feature]]
+- [[Customer Invoice|Customer Invoice Feature]]
 
 ## 3. Notes/Additional Information
 

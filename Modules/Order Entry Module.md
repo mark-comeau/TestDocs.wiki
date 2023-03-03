@@ -10,9 +10,9 @@
 ## 1. Overview
 
 ## 2. Features
-  - [[Order|Order Feature]]
-  - [[Sales Order|Sales Order Feature]]
-    - [[Sales Order Line Item|Sales Order Line Item Feature]]
+- [[Order|Order Feature]]
+- [[Sales Order|Sales Order Feature]]
+  - [[Sales Order Line Item|Sales Order Line Item Feature]]
 
 ## 3. Notes/Additional Information
 

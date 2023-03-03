@@ -10,8 +10,8 @@
 ## 1. Overview
 
 ## 2. Features
-  - [[Account|Account Feature]]
-  - [[Journal Entry|Journal Entry Feature]]
+- [[Account|Account Feature]]
+- [[Journal Entry|Journal Entry Feature]]
 
 ## 3. Notes/Additional Information
 

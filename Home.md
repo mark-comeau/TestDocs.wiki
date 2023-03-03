@@ -10,23 +10,23 @@
 ## 1. Overview
 
 ## 2. Architecture Features
-  - [[Angular|Angular Architecture Feature]]
-  - [[ArangoDB|ArangoDB Architecture Feature]]
-  - [[Electron|Electron Architecture Feature]]
-  - Microsoft Azure
-    - [[Azure AD B2C Tenant|Azure AD B2C Tenant Architecture Feature]]
-    - [[Azure Function App|Azure Function App Architecture Feature]]
-    - [[Azure Key Vault|Azure Key Vault Architecture Feature]]
-    - [[Azure Static Web App|Azure Static Web App Architecture Feature]]
-    - [[Azure Storage|Azure Storage Architecture Feature]]
-    - [[SignalR|SignalR Architecture Feature]]
+- [[Angular|Angular Architecture Feature]]
+- [[ArangoDB|ArangoDB Architecture Feature]]
+- [[Electron|Electron Architecture Feature]]
+- Microsoft Azure
+  - [[Azure AD B2C Tenant|Azure AD B2C Tenant Architecture Feature]]
+  - [[Azure Function App|Azure Function App Architecture Feature]]
+  - [[Azure Key Vault|Azure Key Vault Architecture Feature]]
+  - [[Azure Static Web App|Azure Static Web App Architecture Feature]]
+  - [[Azure Storage|Azure Storage Architecture Feature]]
+  - [[SignalR|SignalR Architecture Feature]]
 
 ## 3. Modules
-  - [[Accounting|Accounting Module]]
-  - [[Common|Common Module]]
-  - [[Order Entry|Order Entry Module]]
-  - [[Order Processing|Order Processing Module]]
-  - [[Product|Product Module]]
+- [[Accounting|Accounting Module]]
+- [[Common|Common Module]]
+- [[Order Entry|Order Entry Module]]
+- [[Order Processing|Order Processing Module]]
+- [[Product|Product Module]]
 
 ## 4. Notes/Additional Information
 
