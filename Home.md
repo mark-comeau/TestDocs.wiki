@@ -35,6 +35,8 @@
 - Templates
   - [[Product Template|_Product Template]]
   - [[Architecture Feature Template|_Architecture Feature Template]]
+    - [[Architecture Feature Story Issue Template|_Architecture Feature Story Issue Template]]
   - [[Module Template|_Module Template]]
   - [[Feature Template|_Feature Template]]
+    - [[Feature Story Issue Template|_Feature Story Issue Template]]
 - [[Markdown Hints|_Markdown Hints]]
