@@ -1,4 +1,5 @@
-```# {ArchitectureFeatureName} Architecture Feature
+```
+# {ArchitectureFeatureName} Architecture Feature
 [[Home]]
 
 **Contents**

@@ -1,4 +1,5 @@
-```# {ModuleName} Module
+```
+# {ModuleName} Module
 [[Home]]
 
 **Contents**
