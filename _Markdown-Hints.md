@@ -14,11 +14,11 @@
   - e.g. `[Wiki Home](../wiki)`, `[Common Module](../wiki/Common-Module)`, `[Sales Order Feature](../wiki/Sales-Order-Feature)`
 
 
+
 [[resources/logo1.png]]
+
 [[resources/logo2.png]]
-[[/resources/logo1.png]]
-[[/resources/logo2.png]]
-![[resources/logo1.png]]
-![[resources/logo2.png]]
+
 ![[/resources/logo1.png]]
+
 ![[/resources/logo2.png]]
