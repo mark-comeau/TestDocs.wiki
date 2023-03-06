@@ -1,13 +1,7 @@
 # Comsense ERP
 
-[[resources/logo1.png]]
-[[resources/logo2.png]]
-[[/resources/logo1.png]]
-[[/resources/logo2.png]]
-![[resources/logo1.png]]
-![[resources/logo2.png]]
-![[/resources/logo1.png]]
-![[/resources/logo2.png]]
+[[Resources/logo1.png]]
+[[/Resources/logo1.png]]
 
 **Contents**
 - [1. Overview](#1-overview)

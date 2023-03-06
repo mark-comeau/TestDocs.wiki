@@ -1,6 +1,9 @@
 # Order Feature
 [[Home]] > [[Order Entry|Order Entry Module]]
 
+[[Resources/logo1.png]]
+[[/Resources/logo1.png]]
+
 **Contents**
 - [1. Overview](#1-overview)
 - [2. Stories](#2-stories)
