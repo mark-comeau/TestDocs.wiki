@@ -1,5 +1,14 @@
 # Comsense ERP
 
+[[resources/logo1.png]]
+[[resources/logo2.png]]
+[[/resources/logo1.png]]
+[[/resources/logo2.png]]
+![[resources/logo1.png]]
+![[resources/logo2.png]]
+![[/resources/logo1.png]]
+![[/resources/logo2.png]]
+
 **Contents**
 - [1. Overview](#1-overview)
 - [2. Architecture Features](#2-architecture-features)
