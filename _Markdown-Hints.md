@@ -17,8 +17,8 @@
 
 [[resources/logo1.png]]
 
-[[resources/logo2.png]]
+[[/resources/logo1.png]]
+
+![[resources/logo1.png]]
 
 ![[/resources/logo1.png]]
-
-![[/resources/logo2.png]]
