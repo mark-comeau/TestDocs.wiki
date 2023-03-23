@@ -1,7 +1,16 @@
 # Comsense ERP
 
 [[Resources/logo1.png]]
-[[/Resources/logo1.png]]
+
+[[/Resources/test.svg]]
+
+[[/Resources/test.svg]]
+
+![SVG Image1](Resources/test.svg)
+
+![SVG Image2](/Resources/test.svg)
+
+![SVG Image3](../wiki/Resources/test.svg)
 
 **Contents**
 - [1. Overview](#1-overview)

@@ -1,7 +1,6 @@
 # Order Feature
 [[Home]] > [[Order Entry|Order Entry Module]]
 
-[[Resources/logo1.png]]
 [[/Resources/logo1.png]]
 
 **Contents**
