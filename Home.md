@@ -1,5 +1,9 @@
 # Comsense ERP
 
+[[Resources/open_state.svg]]
+
+![](Resources/open_state.svg)
+
 [[Resources/logo1.png]]
 
 ## Test 1
