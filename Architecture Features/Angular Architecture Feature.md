@@ -1,6 +1,18 @@
 # Angular Architecture Feature
 [[Home]]
 
+T1
+
+[[Resources/logo1.png]]
+
+T2
+
+![](Resources/logo1.png)
+
+T3
+
+[[/Resources/logo1.png]]
+
 **Contents**
 - [1. Overview](#1-overview)
 - [2. Stories](#2-stories)
